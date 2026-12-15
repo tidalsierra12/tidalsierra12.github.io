@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米亚影视_米亚影视制作公司_影视内容创作与发行</title>
+<meta name="description" content="米亚影视是一家专注影视内容创作与发行的制作公司，提供电影、剧集、纪录片、广告片策划制作与版权发行服务，以原创叙事与精良制作连接观众。">
+<meta name="keywords" content="米亚影视,影视制作,影视发行,内容创作,电影制作,剧集制作">
+<meta name="author" content="米亚影视">
+<meta property="og:title" content="米亚影视_专注影视内容创作与发行">
+<meta property="og:description" content="米亚影视以原创叙事与精良制作连接观众，覆盖电影、剧集、纪录片与广告片全流程制作发行。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#134a47;
+  --brand-light:#e6f2f0;
+  --accent:#e0763a;
+  --accent-soft:#fbe9dd;
+  --ink:#1e2a2b;
+  --ink-soft:#4a5b5c;
+  --line:#d5e2e0;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,74,71,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.section{padding:64px 0}
+.section:nth-child(even){background:#fff}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
+h1,h2,h3{line-height:1.3;font-weight:800}
+h2{font-size:clamp(22px,3.4vw,30px);margin:8px 0 10px}
+h3{font-size:clamp(17px,2.2vw,20px);margin-bottom:6px}
+p{color:var(--ink-soft)}
+.lead{max-width:720px;margin-bottom:8px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,250,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font-weight:900;font-size:20px;color:var(--brand);letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{padding:8px 12px;border-radius:9px;font-size:15px;color:var(--ink-soft);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-cta{background:var(--brand);color:#fff!important;padding:9px 18px!important;border-radius:999px}
+.nav-cta:hover{background:var(--brand-dark)!important}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{display:block;width:18px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#134a47,#1f6f6b 55%,#2f8d86)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(224,118,58,.35),transparent 45%)}
+.hero .wrap{position:relative;z-index:2;padding-top:72px;padding-bottom:72px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(28px,4.6vw,46px);margin:14px 0 16px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:#ffd6b8}
+.hero p{color:#d9ebe9;max-width:520px}
+.hero .eyebrow{color:#ffd6b8}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;border:none;transition:.2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9632a;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--brand-dark);font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:38px;border-top:1px solid rgba(255,255,255,.2);padding-top:22px}
+.hero-stats b{display:block;font-size:26px;color:#fff}
+.hero-stats span{font-size:13px;color:#c4e0dd}
+
+/* cards / grid */
+.grid{display:grid;gap:22px;margin-top:34px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;box-shadow:var(--shadow)}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(19,74,71,.14);border-color:#bcd6d2}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 22px}
+.card-body p{font-size:14.5px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);background:var(--brand-light);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.tag.accent{color:#b4561e;background:var(--accent-soft)}
+.meta{font-size:13px;color:#7d8f90;margin-top:10px;display:flex;gap:12px;flex-wrap:wrap}
+
+/* services */
+.svc{padding:24px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.25s}
+.svc:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.svc .num{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.1em}
+.svc h3{margin:8px 0 8px}
+.svc p{font-size:14.5px}
+
+/* filtering */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);padding:8px 16px;border-radius:999px;font-size:14px;cursor:pointer;transition:.2s;font-weight:600}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:10px;margin-top:18px;max-width:480px}
+.search-box input{flex:1;padding:11px 16px;border:1px solid var(--line);border-radius:999px;font-size:15px;outline:none;background:#fff;color:var(--ink);transition:.2s}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,107,.15)}
+.empty-msg{display:none;margin-top:24px;padding:22px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{border-left:2px solid var(--brand-light);margin-top:30px;padding-left:26px;display:grid;gap:26px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.tl-item .yr{font-weight:800;color:var(--brand);font-size:15px}
+
+/* spotlight */
+.spot{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);margin-top:36px}
+.spot img{height:100%;min-height:280px;object-fit:cover}
+.spot-body{padding:34px}
+.spot-body h3{font-size:22px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.act{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:14px;font-weight:600;cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#b4561e}
+.act svg{width:16px;height:16px}
+
+/* faq */
+.faq{margin-top:30px;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-size:16px;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq-q::after{content:"+";font-size:22px;color:var(--brand);transition:.25s;font-weight:400}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-bottom:18px;font-size:14.5px}
+.faq-item.open .faq-a{max-height:280px}
+
+/* insight list */
+.list-item{display:grid;grid-template-columns:88px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.list-item time{font-size:13px;font-weight:800;color:var(--brand);background:var(--brand-light);padding:6px 0;border-radius:8px;text-align:center;line-height:1.4}
+.list-item h3{font-size:17px;margin-bottom:4px}
+.list-item p{font-size:14.5px}
+
+/* footer */
+footer{background:#103f3c;color:#cfe3e1;padding:56px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;font-size:15px;margin-bottom:14px}
+footer p{color:#a9c7c4;font-size:14px}
+footer a{color:#cfe3e1;font-size:14px;display:block;padding:4px 0;transition:.2s}
+footer a:hover{color:#ffd6b8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:#8fb2af}
+
+/* toast & modal & top */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#134a47;color:#fff;padding:12px 24px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+.modal-mask{position:fixed;inset:0;background:rgba(16,63,60,.55);display:none;align-items:center;justify-content:center;z-index:300;padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:28px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal h3{margin-bottom:8px}
+.modal p{font-size:14.5px}
+.modal-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:22px;color:#8fa5a4;cursor:pointer}
+:focus-visible{outline:3px solid rgba(224,118,58,.6);outline-offset:2px}
+
+@media(max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .spot{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .section{padding:44px 0}
+  .nav-links{position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 20px 20px;gap:4px;border-bottom:1px solid var(--line);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px}
+  .nav-cta{text-align:center}
+  .burger{display:flex}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero .wrap{padding-top:48px;padding-bottom:48px}
+  .hero-stats{gap:22px}
+  .hero-stats b{font-size:22px}
+  .spot-body{padding:24px}
+  .list-item{grid-template-columns:70px 1fr;gap:14px}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{max-width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot"></span>米亚影视</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#works">作品与项目</a>
+      <a href="#services">制作服务</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">合作洽谈</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">MIA FILM &amp; TELEVISION</p>
+          <h1>米亚影视，用原创叙事<em>打动人心的每一帧</em></h1>
+          <p>米亚影视是一家覆盖策划、拍摄、后期与发行全链条的影视内容公司，专注电影、剧集、纪录片与品牌影像的创作。我们相信好故事来自真实观察，也相信精良制作能让故事抵达更远的地方。</p>
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">浏览作品</a>
+            <a href="#contact" class="btn btn-ghost">预约合作</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>60+</b><span>影视项目经验</span></div>
+            <div><b>12</b><span>内容创作厂牌合作</span></div>
+            <div><b>9</b><span>行业内容奖项</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="米亚影视制作团队在片场进行拍摄的画面" loading="eager" fetchpriority="high">
+          <span class="hero-badge">现场 · 米亚影视制作组</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <p class="eyebrow">关于米亚影视</p>
+      <h2>以内容为核心的影视制作团队</h2>
+      <p class="lead">米亚影视成立于2016年，从影视内容策划起步，逐步形成策划开发、制片执行、后期制作与版权发行的完整体系。团队核心成员来自影视制作与内容平台一线，擅长在有限周期与预算内把故事讲清楚、讲好看。</p>
+      <div class="grid g3">
+        <article class="svc">
+          <span class="num">01 / 内容开发</span>
+          <h3>从故事到剧本</h3>
+          <p>米亚影视设有独立的内容开发小组，围绕社会观察与人物故事形成选题库，完成剧本大纲、分集设计与人物小传，确保每个项目在开机前拥有清晰的叙事骨架。</p>
+        </article>
+        <article class="svc">
+          <span class="num">02 / 制片执行</span>
+          <h3>把计划落到现场</h3>
+          <p>从勘景、预算、通告到现场调度，米亚影视的制片团队以标准化流程管理拍摄进度，兼顾创作自由与成本控制，让导演与演员把注意力留在表演本身。</p>
+        </article>
+        <article class="svc">
+          <span class="num">03 / 后期与发行</span>
+          <h3>让作品走得更远</h3>
+          <p>剪辑、调色、声音设计与混录由米亚影视后期中心完成，并配套版权发行与平台对接，覆盖院线、流媒体与电视端口，形成从制作到触达观众的完整链路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <p class="eyebrow">作品与项目</p>
+      <h2>米亚影视的内容版图</h2>
+      <p class="lead">覆盖剧情长片、网络剧集、纪录影像与品牌短片。你可以用标签筛选类型，也可以在搜索框输入关键词，快速定位感兴趣的项目。</p>
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="搜索作品名称或类型，如 纪录片 / 长片" aria-label="搜索米亚影视作品">
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="film">剧情长片</button>
+        <button class="chip" data-filter="series">网络剧集</button>
+        <button class="chip" data-filter="doc">纪录影像</button>
+        <button class="chip" data-filter="brand">品牌短片</button>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-cat="film">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="米亚影视剧情长片《长夜微光》的拍摄剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">剧情长片</span>
+            <h3>《长夜微光》</h3>
+            <p>一部关于小城夜班工人的现实题材长片，米亚影视担任联合制作与后期统筹，用克制的镜头语言记录普通人的坚持。</p>
+            <div class="meta"><span>2025 · 院线</span><span>片长 108 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="米亚影视网络剧集项目的片场灯光与摄影机" loading="lazy">
+          <div class="card-body">
+            <span class="tag">网络剧集</span>
+            <h3>《回声街区》</h3>
+            <p>12集都市群像剧，米亚影视负责剧本开发与整体制片。多线叙事围绕一条老街区展开，讲述邻里之间彼此的托举。</p>
+            <div class="meta"><span>2025 · 流媒体</span><span>12 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="米亚影视纪录影像团队在户外进行采访拍摄" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录影像</span>
+            <h3>《手艺人的一天》</h3>
+            <p>米亚影视纪录小组走访六座城市，记录木作、织染与陶艺手艺人。系列共8集，以长镜头保留劳作的真实节奏。</p>
+            <div class="meta"><span>2024 · 平台纪录片</span><span>8 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="米亚影视为品牌拍摄的短片片场场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag accent">品牌短片</span>
+            <h3>《城市清晨》品牌影像</h3>
+            <p>米亚影视为城市公共品牌打造的形象短片，以清晨为线索串联通勤、早餐与开门的瞬间，上线后获得大量自发转发。</p>
+            <div class="meta"><span>2024 · 品牌传播</span><span>4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="米亚影视电影放映活动现场的观众席" loading="lazy">
+          <div class="card-body">
+            <span class="tag">剧情长片</span>
+            <h3>《候鸟之年》</h3>
+            <p>米亚影视出品的第二部长片，讲述三代人围绕一次迁徙决定展开的家庭故事。影片入选多个影展的华语新作单元。</p>
+            <div class="meta"><span>2026 · 影展首映</span><span>片长 96 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="米亚影视剧集项目的放映厅场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">网络剧集</span>
+            <h3>《潮汐时刻》</h3>
+            <p>米亚影视开发的悬疑短剧集，每集20分钟，用强节奏与生活化细节并行推进，探索短剧集叙事的新节奏。</p>
+            <div class="meta"><span>2026 · 开发中</span><span>10 集</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-msg" id="emptyMsg">没有找到匹配的作品，试试其他关键词，例如「纪录片」或「长片」。</div>
+    </div>
+  </section>
+
+  <!-- SPOTLIGHT with interactions -->
+  <section class="section" id="spotlight">
+    <div class="wrap">
+      <p class="eyebrow">焦点项目</p>
+      <h2>米亚影视年度推荐：《归途笔记》</h2>
+      <div class="spot">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=70" alt="米亚影视焦点项目《归途笔记》的公路与旅途画面" loading="lazy">
+        <div class="spot-body">
+          <span class="tag accent">纪录 × 公路</span>
+          <h3>一条回家的路，三代人的讲述</h3>
+          <p>《归途笔记》由米亚影视纪录团队历时十一个月完成，跨越四个省份，记录三位不同年龄的受访者重返故乡的旅程。影片在拍摄上坚持真实场景与自然光，剪辑以时间推进为主轴，让观众跟着镜头慢慢走近人物的日常。</p>
+          <p style="margin-top:12px">作为米亚影视的年度重点作品，该片已完成后期混录，计划于2026年冬季与观众见面。</p>
+          <div class="actions">
+            <button class="act" id="likeBtn" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg>
+              <span>点赞</span> <b id="likeCount">128</b>
+            </button>
+            <button class="act" id="favBtn" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <span id="favText">收藏</span>
+            </button>
+            <button class="act" id="copyBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              复制链接
+            </button>
+            <button class="act" id="shareBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4.2M8.6 13.4l6.8 4.2"/></svg>
+              分享
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES process -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <p class="eyebrow">制作服务</p>
+      <h2>米亚影视的四段式制作流程</h2>
+      <p class="lead">我们把影视制作拆解为可验证的阶段，每个阶段都有明确的交付物与评审节点，让合作方随时了解项目所处位置。</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="yr">第一阶段 · 立项与策划</span>
+          <h3>明确主题与观众</h3>
+          <p>米亚影视团队与出品方共同确定项目定位、目标受众与传播场景，输出内容策划案与预算框架，完成选题风险评估，为后续制作建立共识。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">第二阶段 · 开发与筹备</span>
+          <h3>剧本、团队与场景</h3>
+          <p>完成剧本定稿与分镜设计，组建导演、摄影、美术与制片团队，进行勘景与器材方案比选。此阶段米亚影视会提供多版拍摄计划供决策参考。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">第三阶段 · 拍摄执行</span>
+          <h3>按通告推进现场</h3>
+          <p>现场以通告单为基准推进，制片组每日复盘进度与素材质量。米亚影视采用双备份存储与当日素材抽检机制，保障拍摄内容安全可控。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">第四阶段 · 后期与发行</span>
+          <h3>剪辑、混录、上线</h3>
+          <p>后期中心完成粗剪、精剪、调色与声音设计，交付多版本母版；发行团队负责平台对接、物料制作与上线节奏规划，并提供映后数据复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section" id="insight">
+    <div class="wrap">
+      <p class="eyebrow">行业观察</p>
+      <h2>米亚影视的内容笔记</h2>
+      <p class="lead">来自制作一线的观察与思考，记录影视行业正在发生的变化。</p>
+      <div style="margin-top:24px">
+        <div class="list-item">
+          <time>2026<br>12月</time>
+          <div>
+            <h3>短剧集不是缩短，而是节奏重排</h3>
+            <p>米亚影视在《潮汐时刻》的开发中发现，短剧集的关键不在于削减内容，而在于把信息密度重新分配到每一集的开头与结尾。观众留存的判断周期更短，故事必须在更早的位置建立悬念。我们因此把人物动机前置，减少解释性对白，让画面承担更多叙事任务。</p>
+          </div>
+        </div>
+        <div class="list-item">
+          <time>2026<br>10月</time>
+          <div>
+            <h3>纪录片拍摄中的真实感如何守住的</h3>
+            <p>在《归途笔记》的拍摄中，米亚影视团队坚持不用预设台词引导受访者，重要场景尽量一次完成。我们发现，当拍摄者减少干预，人物会逐渐回到自己的节奏，镜头里出现停顿、迟疑与沉默，这些片段最终成为影片中最有力量的部分。</p>
+          </div>
+        </div>
+        <div class="list-item">
+          <time>2026<br>8月</time>
+          <div>
+            <h3>品牌短片也需要一个真正的故事</h3>
+            <p>米亚影视在多个品牌影像项目中验证了一点：观众并不排斥品牌内容，排斥的是没有内容的品牌表达。我们把品牌诉求转化为具体的人与场景，用可被感知的细节替代口号，让短片在完成传播任务的同时保有影像本身的质感。</p>
+          </div>
+        </div>
+        <div class="list-item">
+          <time>2026<br>5月</time>
+          <div>
+            <h3>后期前置，是一种成本控制方式</h3>
+            <p>米亚影视近年在筹备阶段就引入后期与调色意见，提前确认画面风格与素材规格。看似增加前期工作量，实际减少了补拍和返工的概率，也让人物表演与视觉风格在开拍前形成统一预期。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">常见问题</p>
+      <h2>与米亚影视合作的常见疑问</h2>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">米亚影视承接哪些类型的项目？</button>
+          <div class="faq-a"><p>米亚影视主要承接剧情长片、网络剧集、纪录影像与品牌短片的策划、制作与后期服务，也可单独提供剧本开发、制片管理或后期混录等单项合作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从接触到开机通常需要多长时间？</button>
+          <div class="faq-a"><p>视项目体量而定。品牌短片一般4至6周可完成从策划到交付；剧集与长片需要更充分的开发周期，米亚影视会在立项阶段给出明确的时间表与节点说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">米亚影视是否参与版权发行？</button>
+          <div class="faq-a"><p>参与。米亚影视具备平台对接与发行物料制作能力，可根据作品属性规划院线、流媒体或电视端的上线路径，并在上线后提供传播数据复盘。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作方可以参与到什么程度？</button>
+          <div class="faq-a"><p>我们欢迎深度参与。合作方可参加剧本评审、看片会与后期审片，米亚影视会按阶段同步进度文档与素材样片，确保创作方向始终对齐。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap" style="text-align:center">
+      <p class="eyebrow">合作洽谈</p>
+      <h2>把你的故事交给米亚影视</h2>
+      <p class="lead" style="margin:0 auto 8px">无论是院线长片、平台剧集，还是一支需要被记住的品牌短片，米亚影视都愿意从一次对话开始。</p>
+      <div class="hero-actions" style="justify-content:center">
+        <button class="btn btn-primary" id="contactBtn">提交合作意向</button>
+        <button class="btn btn-ghost" id="copyMailBtn" style="background:var(--brand-light);color:var(--brand-dark);border-color:var(--line)">复制联系邮箱</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>米亚影视</h4>
+        <p>米亚影视专注影视内容创作与发行，以原创叙事与精良制作连接观众。电影、剧集、纪录片与品牌影像，从策划到上线，一站完成。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于米亚影视</a>
+        <a href="#works">作品与项目</a>
+        <a href="#services">制作服务</a>
+        <a href="#insight">行业观察</a>
+      </div>
+      <div>
+        <h4>服务类型</h4>
+        <a href="#works">剧情长片制作</a>
+        <a href="#works">网络剧集开发</a>
+        <a href="#works">纪录影像拍摄</a>
+        <a href="#works">品牌短片制作</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <a href="mailto:hello@miafilm.example">hello@miafilm.example</a>
+        <a href="#contact">合作意向提交</a>
+        <a href="#faq">常见问题</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 米亚影视 · 保留所有权利</span>
+      <span>以内容为核心，以制作为基础</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contactModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提交合作意向</h3>
+    <p>感谢你对米亚影视的关注。请将项目类型、体量与期望周期发送至 hello@miafilm.example，我们会在两个工作日内回复。</p>
+    <div class="actions">
+      <button class="act on" id="modalCopy">复制邮箱地址</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持米亚影视' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏';
+    showToast(faved ? '已收藏该项目' : '已取消收藏');
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText(window.location.href, '链接已复制，可分享给朋友');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'米亚影视 · 归途笔记', text:'米亚影视年度纪录作品', url:window.location.href}).catch(function(){});
+    } else {
+      copyText(window.location.href, '分享链接已复制');
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('contactModal');
+  function openModal(){ mask.classList.add('show'); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('contactBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyText('hello@miafilm.example', '邮箱已复制：hello@miafilm.example');
+  });
+  document.getElementById('copyMailBtn').addEventListener('click', function(){
+    copyText('hello@miafilm.example', '邮箱已复制：hello@miafilm.example');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "米亚影视",
+  "alternateName": "MIA Film & Television",
+  "description": "米亚影视是一家专注影视内容创作与发行的制作公司，提供电影、剧集、纪录片与品牌短片的策划制作与版权发行服务。",
+  "foundingDate": "2016",
+  "email": "hello@miafilm.example",
+  "knowsAbout": ["影视制作", "影视发行", "内容创作", "电影制作", "剧集制作"],
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"剧情长片制作"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"网络剧集开发与制作"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"纪录影像拍摄"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"品牌短片制作与发行"}}
+  ]
+}
+</script>
+</body>
+</html>

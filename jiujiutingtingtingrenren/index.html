@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久婷婷婷人人_久久婷婷婷人人品牌社区_久久婷婷婷人人生活美学</title>
+<meta name="description" content="久久婷婷婷人人官方网站，专注生活美学与社区共创，提供精品好物、内容资讯、活动资讯与会员服务，陪伴每一次日常选择。">
+<meta name="keywords" content="久久婷婷婷人人,生活美学,社区共创,品牌资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1d4b48;
+  --brand-soft:#e3f0ee;
+  --accent:#d08a3e;
+  --accent-soft:#f7ead9;
+  --ink:#22303a;
+  --ink-2:#4d5f6b;
+  --line:#d8e3e1;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(31,66,63,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--brand-deep)}
+p{color:var(--ink-2)}
+.sec{padding:clamp(44px,6vw,84px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,3.4vw,44px)}
+.sec-head .kicker{display:inline-block;font-size:.82rem;letter-spacing:.22em;color:var(--accent);font-weight:700;margin-bottom:12px}
+.sec-head p{margin-top:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.95rem;font-weight:600;transition:.25s;font-family:inherit;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--brand-soft);border-color:var(--brand)}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(246,249,248,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:clamp(1.1rem,2vw,1.35rem);font-weight:800;color:var(--brand-deep);letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(140deg,var(--brand),var(--accent));display:inline-block}
+.menu{display:flex;align-items:center;gap:clamp(10px,2vw,26px)}
+.menu a{font-size:.94rem;color:var(--ink-2);padding:6px 2px;border-bottom:2px solid transparent;transition:.22s}
+.menu a:hover,.menu a:focus-visible{color:var(--brand-deep);border-color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;transition:.2s}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,106,.14)}
+.search-box input{border:0;outline:none;width:150px;font-size:.9rem;font-family:inherit;color:var(--ink);background:transparent}
+.search-box button{border:0;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer;font-weight:600;font-family:inherit;transition:.2s}
+.search-box button:hover{background:var(--brand);color:#fff}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{width:18px;height:2px;background:var(--brand-deep);transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(52px,7vw,96px) 0}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(1100px 480px at 82% 8%,rgba(208,138,62,.16),transparent 62%),radial-gradient(900px 420px at 6% 90%,rgba(47,111,106,.16),transparent 60%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.9vw,3rem);color:var(--brand-deep);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:clamp(.98rem,1.2vw,1.08rem);max-width:52ch;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.45rem);color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{display:grid;grid-template-columns:1.25fr .75fr;grid-template-rows:auto auto;gap:14px}
+.hero-media figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dbe7e5;position:relative}
+.hero-media figure:first-child{grid-row:span 2}
+.hero-media figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.hero-media figure:hover img{transform:scale(1.05)}
+.hero-media figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;font-size:.78rem;color:#fff;background:linear-gradient(transparent,rgba(21,50,47,.78))}
+
+/* tags */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:7px 16px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* cards */
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e6efed}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .tagline{font-size:.76rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+.card p{font-size:.92rem}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.actions{display:flex;gap:8px}
+.icon-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:5px 12px;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.2s;font-family:inherit}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5518}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{display:grid;gap:14px;margin-top:20px}
+.split li{display:flex;gap:12px;font-size:.94rem;color:var(--ink-2)}
+.split li b{color:var(--brand-deep)}
+.check{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:3px}
+
+/* filter results */
+#filterNote{font-size:.86rem;color:var(--brand-deep);background:var(--brand-soft);border-radius:10px;padding:8px 14px;display:none;margin-bottom:16px}
+#filterNote.show{display:inline-block}
+
+/* faq */
+.faq{max-width:880px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-family:inherit}
+.faq-item button .plus{transition:transform .25s;color:var(--accent)}
+.faq-item.open button .plus{transform:rotate(45deg)}
+.faq-body{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-body p{padding:0 20px 18px;font-size:.93rem}
+
+/* newsletter / cta */
+.cta{background:linear-gradient(135deg,var(--brand-deep),var(--brand));border-radius:calc(var(--radius) + 6px);padding:clamp(30px,5vw,58px);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.85);margin-top:10px}
+.cta form{display:flex;gap:10px;flex-wrap:wrap}
+.cta input{flex:1 1 180px;padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.95rem;outline:none}
+.cta input::placeholder{color:rgba(255,255,255,.72)}
+.cta input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.cta .btn{background:var(--accent);color:#fff}
+.cta .btn:hover{background:#b9762f}
+
+/* footer */
+footer{background:#173a37;color:#c8dad7;padding:clamp(38px,5vw,64px) 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer li,footer a{font-size:.88rem;color:#a9c3bf}
+footer li{margin-bottom:8px}
+footer a:hover,footer a:focus-visible{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#93b1ad}
+.foot-bottom .links{display:flex;gap:16px;flex-wrap:wrap}
+
+/* toast & top */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(16,40,38,.55);display:none;place-items:center;padding:20px;z-index:120}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:28px;box-shadow:var(--shadow);position:relative}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:.92rem}
+.modal .close{position:absolute;top:12px;right:14px;border:0;background:var(--brand-soft);color:var(--brand-deep);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem}
+.modal .btn{margin-top:18px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{grid-template-columns:1.2fr .8fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:8px 0}
+  .menu.open{display:flex}
+  .menu a{padding:13px 22px;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  .menu a:last-child{border-bottom:0}
+  .menu a:hover{border-left-color:var(--brand);background:var(--brand-soft)}
+  .burger{display:flex}
+  .nav{position:relative}
+  .search-box input{width:96px}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-media{grid-template-columns:1fr;grid-template-rows:auto}
+  .hero-media figure:first-child{grid-row:auto;aspect-ratio:16/11}
+  .hero-media figure{aspect-ratio:16/10}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .sec{padding:38px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::selection{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot"></span>久久婷婷婷人人</a>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#selection">精选好物</a>
+      <a href="#insight">美学资讯</a>
+      <a href="#events">活动日程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索好物与资讯" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>久久婷婷婷人人，把<em>长久的日常</em>过成值得回味的生活</h1>
+        <p>久久婷婷婷人人是一个以生活美学为底色的品牌社区。我们相信好的选择不需要喧哗：从器物、空间到内容与相聚，每一次认真挑选，都会在时间里慢慢生长。这里汇集好物推荐、审美观察、线下活动与会员共创，为每一个重视生活质感的你，提供可信赖的参考。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#selection">浏览精选好物</a>
+          <a class="btn ghost" href="#story">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 年</b><span>持续深耕生活美学</span></div>
+          <div class="stat"><b>360+</b><span>合作设计师与工坊</span></div>
+          <div class="stat"><b>24 城</b><span>会员线下共创站点</span></div>
+        </div>
+        <div class="chips" aria-label="热门话题标签">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="器物">器物</button>
+          <button class="chip" data-tag="空间">空间</button>
+          <button class="chip" data-tag="内容">内容</button>
+          <button class="chip" data-tag="相聚">相聚</button>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=70" alt="久久婷婷婷人人美学空间内明亮整洁的客厅陈设" loading="lazy">
+          <figcaption>久久婷婷婷人人 · 城市会客厅</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" alt="久久婷婷婷人人精选的手冲咖啡器具与杯盏" loading="lazy">
+          <figcaption>器物精选</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=70" alt="久久婷婷婷人人会员共创活动的长桌场景" loading="lazy">
+          <figcaption>会员共创</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section class="sec" id="story" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="久久婷婷婷人人线下体验店内陈列的日用器物" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head" style="margin-bottom:18px">
+          <span class="kicker">BRAND STORY</span>
+          <h2>久久婷婷婷人人的品牌故事</h2>
+          <p>品牌从一间不足三十平方米的小店开始。那时我们只想回答一个问题：怎样让普通的一天，也拥有被认真对待的仪式感？十多年过去，久久婷婷婷人人依然围绕这个朴素的问题延展——器物要耐用，空间要松弛，内容要克制，相聚要真诚。</p>
+        </div>
+        <ul>
+          <li><span class="check">✓</span><span><b>选品逻辑：</b>以耐用、可修复、原料透明为三条底线，拒绝一次性审美，让每一件器物都能陪伴更久。</span></li>
+          <li><span class="check">✓</span><span><b>内容主张：</b>不追逐短暂热点，用长文、访谈与实地探访，记录真实的使用体验与生活判断。</span></li>
+          <li><span class="check">✓</span><span><b>社区运营：</b>以城市站点为节点，会员可参与选品试用、主题共读与手作工坊，共同决定下一季的清单。</span></li>
+          <li><span class="check">✓</span><span><b>可持续实践：</b>包装减量、旧物回收与工坊修复计划并行，让美学与责任在同一套标准里落地。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- selection -->
+  <section class="sec" id="selection">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CURATED SELECTION</span>
+        <h2>久久婷婷婷人人精选好物</h2>
+        <p>由选品团队与会员共同试用后留下的清单。每件好物都配有真实使用笔记，方便你按自己的生活节奏做判断。点击标签可快速筛选，搜索框支持标题与简介关键词过滤。</p>
+      </div>
+      <div id="filterNote" role="status" aria-live="polite"></div>
+      <div class="grid g3" id="cardGrid">
+
+        <article class="card" data-tag="器物" data-title="白瓷手冲壶 日常冲泡的温度">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=70" alt="久久婷婷婷人人精选白瓷手冲壶与滤杯组合" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">器物 · 冲泡</span>
+            <h3>白瓷手冲壶：日常冲泡的温度</h3>
+            <p>壶嘴收敛、出水稳定，适合刚开始练习手冲的人。白瓷釉面易清洁，长期使用也不易留渍，是久久婷婷婷人人编辑部常驻办公桌的一件。</p>
+            <div class="meta">
+              <span>阅读 2,136</span>
+              <div class="actions">
+                <button class="icon-btn likeBtn" type="button" aria-pressed="false">♡ <span>128</span></button>
+                <button class="icon-btn saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="空间" data-title="原木长桌 让家多一处相聚">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=70" alt="久久婷婷婷人人推荐的原木长桌与自然采光客厅" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">空间 · 家具</span>
+            <h3>原木长桌：让家多一处相聚</h3>
+            <p>一张能吃饭、能工作、也能摊开手作材料的长桌，是许多会员的共同选择。我们更关注木材来源与表面处理方式，而非复杂的造型。</p>
+            <div class="meta">
+              <span>阅读 1,874</span>
+              <div class="actions">
+                <button class="icon-btn likeBtn" type="button" aria-pressed="false">♡ <span>96</span></button>
+                <button class="icon-btn saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="内容" data-title="慢读计划 一周三次的纸页时间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="久久婷婷婷人人慢读计划使用的纸质书与阅读灯" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">内容 · 阅读</span>
+            <h3>慢读计划：一周三次的纸页时间</h3>
+            <p>我们把阅读拆成可执行的小单元，每周三次、每次二十分钟。会员可在站点交换书单，也可以在线上留下批注，让阅读从独处变成温和的交流。</p>
+            <div class="meta">
+              <span>阅读 3,042</span>
+              <div class="actions">
+                <button class="icon-btn likeBtn" type="button" aria-pressed="false">♡ <span>215</span></button>
+                <button class="icon-btn saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器物" data-title="亚麻桌布 一块布改变一张桌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="久久婷婷婷人人推荐的亚麻桌布铺陈在餐桌上" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">器物 · 织物</span>
+            <h3>亚麻桌布：一块布改变一张桌</h3>
+            <p>亚麻透气、越洗越软，褶皱本身就是质感的一部分。选品笔记里，我们记录了三种尺寸与两种洗护方式，帮助你判断是否适合自家的餐桌。</p>
+            <div class="meta">
+              <span>阅读 1,265</span>
+              <div class="actions">
+                <button class="icon-btn likeBtn" type="button" aria-pressed="false">♡ <span>74</span></button>
+                <button class="icon-btn saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="相聚" data-title="周末共食 一锅汤的社交">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="久久婷婷婷人人周末共食活动的餐桌与人" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">相聚 · 共食</span>
+            <h3>周末共食：一锅汤的社交</h3>
+            <p>不设复杂流程，每人带一种食材，一起完成一锅汤。久久婷婷婷人人的共食活动更看重节奏：慢慢备菜、慢慢吃、慢慢聊，让陌生感自然消退。</p>
+            <div class="meta">
+              <span>阅读 2,518</span>
+              <div class="actions">
+                <button class="icon-btn likeBtn" type="button" aria-pressed="false">♡ <span>163</span></button>
+                <button class="icon-btn saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="空间" data-title="一盏灯的位置 决定夜晚的情绪">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=70" alt="久久婷婷婷人人空间笔记中的落地灯与阅读角" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">空间 · 照明</span>
+            <h3>一盏灯的位置，决定夜晚的情绪</h3>
+            <p>照明是空间里最容易被忽略、却最快改变氛围的一环。我们从色温、遮光与摆放高度三个角度，给出普通家庭可直接照做的建议。</p>
+            <div class="meta">
+              <span>阅读 1,633</span>
+              <div class="actions">
+                <button class="icon-btn likeBtn" type="button" aria-pressed="false">♡ <span>88</span></button>
+                <button class="icon-btn saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- insight -->
+  <section class="sec" id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">AESTHETIC NOTES</span>
+        <h2>久久婷婷婷人人美学资讯</h2>
+        <p>我们把近期的观察整理成短文与点评：从材料趋势到日常习惯，从空间改造到内容创作。以下资讯由编辑部与会员投稿共同组成，持续更新。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=70" alt="久久婷婷婷人人观察的朴素材质与自然光空间" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">趋势观察</span>
+            <h3>从「装得满」到「留得白」：空间审美的转向</h3>
+            <p>近两年，会员咨询中出现频率最高的问题不再是“还缺什么”，而是“可以拿掉什么”。留白不是空，它把注意力还给真正重要的物件与习惯。久久婷婷婷人人在多个城市的站点改造中，都优先减少固定家具，让空间随季节和使用者变化。这样的转向背后，是生活节奏趋于稳定后的自信。</p>
+            <div class="meta"><span>2026 年 11 月 · 编辑部</span>
+              <button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·空间审美的转向">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="久久婷婷婷人人办公空间中的共享长桌与会话场景" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">会员投稿</span>
+            <h3>把工位变成会客厅：一位会员的改造记录</h3>
+            <p>会员林女士用一张窄桌、两盏可调光灯和一排开放搁板，把朝北的小房间改成了既能办公也能待客的空间。她的经验是：先确定每天最常用的三个动作，再围绕它们摆放物件。久久婷婷婷人人整理了她的改造清单，附上尺寸与预算区间，供有相似需求的人参考。</p>
+            <div class="meta"><span>2026 年 10 月 · 会员共创</span>
+              <button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·工位改造记录">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=70" alt="久久婷婷婷人人器物研究中的陶瓷杯与修坯工具" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">器物研究</span>
+            <h3>一只杯子能用多久？关于修复的三个答案</h3>
+            <p>我们在三个城市回收了使用五年以上的陶瓷杯，记录开片、缺口与釉色变化。修复并不总是为了恢复原样，有时是让痕迹成为使用史的一部分。久久婷婷婷人人联合工坊推出季度修复日，会员可带旧物到站点，由师傅评估是否值得修、如何修。</p>
+            <div class="meta"><span>2026 年 9 月 · 工坊合作</span>
+              <button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·器物修复记录">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="久久婷婷婷人人共食活动中的食物与餐桌细节" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">生活方式</span>
+            <h3>共食之后：如何让一次相聚留下余温</h3>
+            <p>活动结束后的三天，往往决定一段关系能否延续。我们建议做三件小事：发一张照片、分享一道做法、约下一次时间。久久婷婷婷人人把这类经验写进站点操作手册，让每位主理人都能轻松组织低压力、高质量的相聚。</p>
+            <div class="meta"><span>2026 年 8 月 · 社区运营</span>
+              <button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·共食之后">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- events -->
+  <section class="sec" id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">EVENTS CALENDAR</span>
+        <h2>久久婷婷婷人人活动日程</h2>
+        <p>每季度的活动都围绕“可上手、可交流、可带走”设计。名额有限，会员优先；报名后如临时无法参加，可将名额转赠给朋友，让位置不被浪费。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card" style="padding:22px 22px 24px">
+          <span class="tagline">12 月 · 器物维护</span>
+          <h3 style="margin-top:8px">旧物修复日</h3>
+          <p style="margin-top:8px">带上开裂的杯、松动的木凳或磨损的包袋，工坊师傅现场评估并示范基础修复方法。适合想延长物品寿命、学习简单维护技艺的人。</p>
+          <div class="meta"><span>12 月 13 日 · 城市会客厅</span><button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·旧物修复日">复制报名链接</button></div>
+        </div>
+        <div class="card" style="padding:22px 22px 24px">
+          <span class="tagline">12 月 · 主题共读</span>
+          <h3 style="margin-top:8px">慢读：家与日常</h3>
+          <p style="margin-top:8px">围绕“家如何被使用”展开的共读会。参与者提前阅读指定篇目，现场按小组交流，不要求发言，允许安静旁听，节奏以舒适为先。</p>
+          <div class="meta"><span>12 月 20 日 · 线上 + 线下</span><button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·慢读共读会">复制报名链接</button></div>
+        </div>
+        <div class="card" style="padding:22px 22px 24px">
+          <span class="tagline">1 月 · 新年共创</span>
+          <h3 style="margin-top:8px">一起定下春季清单</h3>
+          <p style="margin-top:8px">会员可提交希望被试用、被研究的生活物件，现场投票并组队试用。入选清单将在久久婷婷婷人人春季刊物中完整呈现，并附上试用笔记。</p>
+          <div class="meta"><span>1 月 10 日 · 各城市站点</span><button class="icon-btn copyBtn" type="button" data-copy="久久婷婷婷人人·春季清单共创">复制报名链接</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section class="sec" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin:0 auto clamp(24px,3.4vw,44px)">
+        <span class="kicker">FAQ</span>
+        <h2>关于久久婷婷婷人人的常见问答</h2>
+        <p>我们整理了会员最常提出的问题，帮助你在加入前先了解合作方式、选品标准与活动参与规则。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">久久婷婷婷人人如何挑选合作品牌与工坊？<span class="plus">＋</span></button>
+          <div class="faq-body"><p>我们优先考虑原料透明、生产可追溯、且愿意提供长期维护方案的合作方。评审包括实地走访、样品长期试用与会员盲测三个环节，任何一项不达标都会暂缓上架。合作并非一次性，而是按季度复盘。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">非会员可以参加线下活动吗？<span class="plus">＋</span></button>
+          <div class="faq-body"><p>可以。每场活动会保留一定比例的开放名额，供首次参与者体验。会员享有优先报名与名额转赠权益。我们建议首次参加者选择“慢读”或“共食”这类低门槛活动，先熟悉站点与节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">精选清单会定期更新吗？<span class="plus">＋</span></button>
+          <div class="faq-body"><p>会按季度更新。更新依据包括会员试用反馈、工坊修复数据与季节适用性。被替换下来的条目不会删除，而是移入归档，保留完整的使用记录，方便长期查阅与比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何向久久婷婷婷人人投稿或提出合作？<span class="plus">＋</span></button>
+          <div class="faq-body"><p>页面底部提供投稿入口，填写简要说明与联系方式即可。编辑部通常在七个工作日内回复。合作类提案请附上品牌背景、产品信息与可持续实践材料，我们会安排对应城市的负责人跟进。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- join -->
+  <section class="sec" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>成为久久婷婷婷人人的共创伙伴</h2>
+          <p>订阅季刊，点击下方按钮加入社区。你会收到精选清单、活动预告与会员专属的试用邀请，也能在站点活动中遇见同频的人。</p>
+        </div>
+        <form id="subForm">
+          <input id="subEmail" type="email" placeholder="输入邮箱加入季刊" aria-label="订阅邮箱" required>
+          <button class="btn" type="submit">立即加入</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>久久婷婷婷人人</h3>
+        <p>以长久的日常为尺度，做可信赖的生活美学品牌社区。精选好物、美学资讯与线下相聚，一起把生活过得更从容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#selection">精选好物</a></li>
+          <li><a href="#insight">美学资讯</a></li>
+          <li><a href="#events">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅季刊</a></li>
+          <li><a href="#join">会员共创</a></li>
+          <li><a href="#events">站点活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@jjtttrr.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>城市站点：24 城持续更新</li>
+        </ul>
+        <button class="btn ghost" id="submitEntry" type="button" style="margin-top:12px">投稿入口</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久婷婷婷人人 · 保留所有权利</span>
+      <div class="links">
+        <a href="#top">回到首页</a>
+        <a href="#faq">使用条款</a>
+        <a href="#join">隐私说明</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎向久久婷婷婷人人投稿：可以是一段使用笔记、一次空间改造，或一场相聚的记录。请将内容简介与联系方式发送至 hello@jjtttrr.example，我们会在七个工作日内回复。</p>
+    <button class="btn" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"久久婷婷婷人人",
+  "url":"https://www.jjtttrr.example/",
+  "description":"久久婷婷婷人人是以生活美学为核心的品牌社区，提供精选好物、美学资讯、线下活动与会员共创服务。",
+  "slogan":"把长久的日常过成值得回味的生活",
+  "foundingDate":"2014",
+  "areaServed":"中国"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* like & save */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* copy */
+  document.querySelectorAll('.copyBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制：' + text); }, fallback);
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制：' + text); }
+        catch(e){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = btn.getAttribute('data-copy').indexOf('报名') > -1 ? '复制报名链接' : (btn.getAttribute('data-copy').indexOf('链接') > -1 ? '复制链接' : '复制链接'); }, 1600);
+    });
+  });
+
+  /* filter chips */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var note = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      var count = 0;
+      cards.forEach(function(card){
+        var match = tag === '全部' || card.getAttribute('data-tag') === tag;
+        card.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      if(tag === '全部'){ note.classList.remove('show'); note.textContent=''; }
+      else { note.textContent = '当前筛选：「' + tag + '」，共 ' + count + ' 条精选内容'; note.classList.add('show'); }
+    });
+  });
+
+  /* search */
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = input.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var match = !q || text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    if(q){
+      note.textContent = '搜索「' + input.value.trim() + '」结果：' + count + ' 条';
+      note.classList.add('show');
+      showToast(count > 0 ? '找到 ' + count + ' 条相关内容' : '暂无匹配内容，试试其他关键词');
+      document.getElementById('selection').scrollIntoView({behavior:'smooth'});
+    } else {
+      note.classList.remove('show');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    var body = item.querySelector('.faq-body');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      body.style.maxHeight = open ? body.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* subscribe */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var val = email.value.trim();
+    if(!val || val.indexOf('@') < 1){ showToast('请填写有效的邮箱地址'); email.focus(); return; }
+    showToast('订阅成功，季刊将发送至 ' + val);
+    email.value = '';
+  });
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    mask.classList.add('show');
+  }
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    openModal('投稿入口','欢迎向久久婷婷婷人人投稿：可以是一段使用笔记、一次空间改造，或一场相聚的记录。请将内容简介与联系方式发送至 hello@jjtttrr.example，我们会在七个工作日内回复。');
+  });
+  document.querySelectorAll('.icon-btn.copyBtn').forEach(function(b){
+    b.addEventListener('dblclick', function(){
+      openModal('分享提示','已为你准备好分享链接。你也可以直接将本条内容推荐给朋友，让更多人了解久久婷婷婷人人的选品与观察。');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  document.getElementById('modalOk').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
